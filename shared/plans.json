@@ -1,0 +1,14 @@
+{
+  "_note": "플랜·가격 단일 출처 (web·brain 공용). 가격·한도는 가안 — 결정 전 (랜딩결제설계 6장 2번). 금액은 원, 부가세 포함.",
+  "currency": "KRW",
+  "vat_included": true,
+  "yearly_discount_pct": 17,
+  "plans": [
+    {"id": "free", "name": "Free", "tagline": "가볍게 확인할 때", "price": {"month": 0, "year": 0},
+     "quota": "월 30회 질문", "features": ["판례·조문 근거 검색", "출처 카드와 시행일 표시", "질문 기록 7일"], "cta": "무료로 시작"},
+    {"id": "pro", "name": "Pro", "tagline": "자주 확인해야 할 때", "highlight": true, "price": {"month": 9900, "year": 98600},
+     "quota": "월 500회 질문", "features": ["Free의 모든 기능", "시행예정 조문 알림", "관계 그래프 보기", "질문 기록 무제한", "답변 공유 링크"], "cta": "Pro 시작하기"},
+    {"id": "org", "name": "기관", "tagline": "중개·법무 사무실", "price": null,
+     "quota": "좌석별 협의", "features": ["Pro의 모든 기능", "관리자 계정", "사용 기록 내보내기"], "cta": "문의하기"}
+  ]
+}

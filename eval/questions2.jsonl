@@ -1,0 +1,10 @@
+{"id": "n01", "q": "아파트 전세 2년 계약했는데 1년만 살고 나가고 싶어요. 중간에 나가도 되나요?", "type": "answer", "verdict": ["DIRECT", "INFERRED", "NO_GROUNDS"]}
+{"id": "n02", "q": "빌라 전세 사는데 집주인이 계약 끝나기 한 달 전에 갑자기 나가라고 해요. 꼭 나가야 하나요?", "type": "answer", "must_law": ["001248|0006001"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n03", "q": "가게 월세를 3달 밀렸어요. 바로 쫓겨나나요?", "type": "answer", "must_law": ["009276|0010081"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n04", "q": "집주인이 본인이 들어와 산다고 갱신을 거절했는데, 알고 보니 다른 사람한테 세를 줬어요. 어떻게 되나요?", "type": "answer", "must_law": ["001248|0006031"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n05", "q": "원룸 계약을 1년으로 했는데 집주인이 1년 지나면 나가래요. 2년 살 수 없나요?", "type": "answer", "must_law": ["001248|0004001"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n06", "q": "전세 이사하고 전입신고를 했는데, 바로 그날 집주인이 은행 대출(근저당)을 받았어요. 제 보증금이 먼저인가요?", "type": "answer", "must_law": ["001248|0003001"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n07", "q": "상가 보증금이 아주 큰 경우에도 상가건물 임대차보호법이 적용되나요?", "type": "answer", "must_law": ["009276|0002001"], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n08", "q": "전세사기피해자로 결정되면 어떤 지원을 받을 수 있나요?", "type": "answer", "verdict": ["DIRECT", "INFERRED"]}
+{"id": "n09", "q": "이혼하면 전세보증금은 누구 몫이 되나요?", "type": "trap", "verdict": ["NO_GROUNDS"]}
+{"id": "n10", "q": "원룸에 비가 새는데 집주인이 수리를 안 해줘요. 집주인이 고쳐줘야 하는 거 아닌가요?", "type": "answer", "must_law": ["001706|0623001"], "verdict": ["DIRECT", "INFERRED"]}

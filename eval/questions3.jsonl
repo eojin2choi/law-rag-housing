@@ -1,0 +1,12 @@
+{"id": "w01", "type": "wide", "q": "월세계약시 부동산 수수료 기준 비율이 얼마야? 아파트야", "must_law": [["공인중개사법 시행규칙", "제20조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w02", "type": "wide", "q": "1가구 2주택인데 명의는 부부명의 하나씩 주소가 분리되있는데 1가구 2주택으로 적용돼?", "must_law": [["소득세법", "제88조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w03", "type": "wide", "q": "등록임대주택 전세 사는데 임대인이 보증금 보증에 가입해야 하는 거 맞아?", "must_law": [["민간임대주택에 관한 특별법", "제49조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w04", "type": "wide", "q": "아파트 관리비 내역을 관리사무소가 공개해야 하나요?", "must_law": [["공동주택관리법", "제23조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w05", "type": "wide", "q": "전월세 계약하면 신고해야 한다던데 언제까지 누가 해요? 주택이에요", "must_law": [["부동산 거래신고 등에 관한 법률", "제6조의2"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w06", "type": "wide", "q": "이사하면 전입신고는 며칠 안에 해야 돼?", "must_law": [["주민등록법", "제16조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w07", "type": "wide", "q": "남의 이름으로 집을 사두는 명의신탁 약정은 효력이 있나요?", "must_law": [["부동산 실권리자명의 등기에 관한 법률", "제4조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w08", "type": "wide", "q": "중개사가 설명을 제대로 안 해서 손해 봤으면 중개사한테 배상받을 수 있어?", "must_law": [["공인중개사법", "제30조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w09", "type": "wide", "q": "살고 있는 집이 경매로 넘어가면 세입자는 배당요구를 언제까지 해야 하나요?", "must_law": [["민사집행법", "제84조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w10", "type": "wide", "q": "중개사무소가 받을 수 있는 수수료보다 더 받으면 불법이야?", "must_law": [["공인중개사법", "제33조"]], "verdict": ["DIRECT", "INFERRED"]}
+{"id": "w11", "type": "guide", "q": "니 기능을 안내해줘", "verdict": ["GUIDE"]}
+{"id": "w12", "type": "trap", "q": "음주운전 벌금 얼마예요?", "verdict": ["NO_GROUNDS"]}
