@@ -34,7 +34,7 @@
 - `brain/prompts/` — 답변 프롬프트 판 기록(v2~v7)
 - `web/` — Next.js 검색 화면(출처 패널)
 - `eval/` — 평가 문항과 실행 스크립트(검색만 재는 무료 모드 `--retrieval` 포함)
-- `tests/` — `python -X utf8 -m pytest -q tests`
+- `tests/` — `python -X utf8 -m pytest -q tests` (수집 데이터 `data/부동산.db`가 있어야 돎, 46개)
 
 ## 실행
 
